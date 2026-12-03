@@ -345,5 +345,8 @@
   "CLEAR IT TO SEE ITS HIDDEN TILES": "RÉUSSISSEZ-LE POUR VOIR SES CASES CACHÉES",
   "Use the arrow keys or WASD to move around the map and head for the exit tile.": "Utilise les flèches ou ZQSD pour te déplacer et rejoins la case de sortie.",
   "Stepping on this tile will cause Map Man to get stuck.\nPress Space to shake him free and get moving again.": "Marcher sur cette case colle Map Man sur place.\nAppuie sur Espace pour le secouer et repartir.",
-  "Press Esc or P during play to pause, or click the screen.": "Appuie sur Échap ou P pendant la partie pour mettre en pause, ou clique sur l'écran."
+  "Press Esc or P during play to pause, or click the screen.": "Appuie sur Échap ou P pendant la partie pour mettre en pause, ou clique sur l'écran.",
+  "Use the left stick or the d-pad to move around the map and head for the exit tile.\nPush the stick a little to walk, all the way to run.": "Utilise le stick gauche ou la croix directionnelle pour te déplacer et rejoins la case de sortie.\nPousse un peu le stick pour marcher, à fond pour courir.",
+  "Stepping on this tile will cause Map Man to get stuck.\nPress A to shake him free and get moving again.": "Marcher sur cette case colle Map Man sur place.\nAppuie sur A pour le secouer et repartir.",
+  "Press the Menu button during play to pause.\nPress B to step back out of a menu.": "Appuie sur le bouton Menu pendant la partie pour mettre en pause.\nAppuie sur B pour revenir en arrière dans un menu."
 }

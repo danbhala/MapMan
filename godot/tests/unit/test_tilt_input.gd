@@ -155,3 +155,16 @@ func test_calibration_without_a_sensor() -> void:
 	assert_false(t.calibrating())
 	t.sample(_gravity(45), 1.0 / 60.0)
 	assert_eq(t._neutral, Vector3.ZERO)
+
+
+func test_controller_stick_walks_then_runs() -> void:
+	var start: float = Dev.t("tilt_threshold")
+	var fast: float = Dev.t("fast_threshold")
+	assert_eq(TiltInput.pad_tilt(Vector2(0.15, 0.0)), Vector2.ZERO, "resting stick is still")
+	var gentle := TiltInput.pad_tilt(Vector2(0.6, 0.0))
+	assert_between(gentle.x, start, fast, "a gentle push walks")
+	var full := TiltInput.pad_tilt(Vector2(0.0, -1.0))
+	assert_lt(full.y, -fast, "a full push up runs up")
+	assert_almost_eq(full.x, 0.0, 0.0001)
+	var diagonal := TiltInput.pad_tilt(Vector2(1.0, 1.0).normalized())
+	assert_almost_eq(diagonal.length(), full.length(), 0.0001, "every direction runs alike")
