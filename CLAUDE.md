@@ -25,6 +25,8 @@ now ported to Godot 4.5.
 - `docs/web.md` – the web version (browser, hosted on Vercel from the
   `web-master` branch) and what it leaves out. Guard Android-only features
   with `OS.has_feature("web")`.
+- `docs/xbox.md` – playing on Xbox: the web version in Edge with a controller
+  (left stick, d-pad, A, B, Menu), and what a native console build needs.
 - `docs/drafting-table.md` – the on-phone level editor and level codes. Read it
   before touching tiles, `godot/scripts/level_code.gd` or its frozen table.
 

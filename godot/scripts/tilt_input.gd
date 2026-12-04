@@ -10,8 +10,11 @@ extends RefCounted
 
 ## Inverting the axes and the shake strength needed to get unstuck are tuned
 ## in the dev menu (Dev.tuning); their defaults live in dev.gd.
-## What keys/gamepad count as: a firm tilt, so MapMan moves at full speed.
+## What keys and the d-pad count as: a firm tilt, so MapMan moves at full speed.
 const KEY_TILT := 0.25
+## A controller's left stick within this of the centre is at rest (matches the
+## move_* actions' deadzone, so the stick never also counts as a key).
+const PAD_DEADZONE := 0.2
 ## After calibrating, keep averaging the device angle for this long so one
 ## shaky reading doesn't set "level" for the whole level.
 const CALIBRATE_SECONDS := 0.25
@@ -142,7 +145,29 @@ func stick_vector() -> Vector2:
 	return stick_offset() / TouchStick.RADIUS * Dev.t("fast_threshold") * 1.5
 
 
+## A controller's left stick in tilt units, like the touch stick: a gentle push
+## walks and a full push runs. Zero when no stick is pushed.
+func pad_vector() -> Vector2:
+	for id in Input.get_connected_joypads():
+		var v := Vector2(
+			Input.get_joy_axis(id, JOY_AXIS_LEFT_X), Input.get_joy_axis(id, JOY_AXIS_LEFT_Y)
+		)
+		if v.length() > PAD_DEADZONE:
+			return pad_tilt(v)
+	return Vector2.ZERO
+
+
+## A stick position (each axis -1..1) as a steering vector: the push past the
+## deadzone, scaled so the rim is 1.5 × the full-speed tilt (as the touch stick).
+static func pad_tilt(stick_at: Vector2) -> Vector2:
+	var push := clampf((stick_at.length() - PAD_DEADZONE) / (1.0 - PAD_DEADZONE), 0.0, 1.0)
+	return stick_at.normalized() * push * Dev.t("fast_threshold") * 1.5
+
+
 func get_vector() -> Vector2:
+	var pad := pad_vector()
+	if pad != Vector2.ZERO:
+		return pad
 	var keys := Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	if keys.length() > 0.0:
 		return keys.normalized() * KEY_TILT

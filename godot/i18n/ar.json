@@ -377,5 +377,8 @@
   "CLEAR IT TO SEE ITS HIDDEN TILES": "اجتزه لترى البلاطات المخفية",
   "Use the arrow keys or WASD to move around the map and head for the exit tile.": "استخدم مفاتيح الأسهم أو WASD للتحرك في الخريطة والوصول إلى مربع الخروج.",
   "Stepping on this tile will cause Map Man to get stuck.\nPress Space to shake him free and get moving again.": "الوقوف على هذا المربع يجعل Map Man يعلق.\nاضغط مفتاح المسافة لهزه وتحريره ومتابعة السير.",
-  "Press Esc or P during play to pause, or click the screen.": "اضغط Esc أو P أثناء اللعب للإيقاف المؤقت، أو انقر على الشاشة."
+  "Press Esc or P during play to pause, or click the screen.": "اضغط Esc أو P أثناء اللعب للإيقاف المؤقت، أو انقر على الشاشة.",
+  "Use the left stick or the d-pad to move around the map and head for the exit tile.\nPush the stick a little to walk, all the way to run.": "استخدم العصا اليسرى أو أزرار الاتجاه للتحرك في الخريطة والوصول إلى مربع الخروج.\nادفع العصا قليلًا للمشي، وإلى آخرها للركض.",
+  "Stepping on this tile will cause Map Man to get stuck.\nPress A to shake him free and get moving again.": "الوقوف على هذا المربع يجعل Map Man يعلق.\nاضغط A لهزه وتحريره ومتابعة السير.",
+  "Press the Menu button during play to pause.\nPress B to step back out of a menu.": "اضغط زر القائمة أثناء اللعب للإيقاف المؤقت.\nاضغط B للرجوع من أي قائمة."
 }

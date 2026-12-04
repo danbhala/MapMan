@@ -345,5 +345,8 @@
   "CLEAR IT TO SEE ITS HIDDEN TILES": "SCHAFF ES, UM VERSTECKTE FELDER ZU SEHEN",
   "Use the arrow keys or WASD to move around the map and head for the exit tile.": "Bewege dich mit den Pfeiltasten oder WASD und steuere das Ausgangsfeld an.",
   "Stepping on this tile will cause Map Man to get stuck.\nPress Space to shake him free and get moving again.": "Wer auf dieses Feld tritt, bleibt kleben.\nDrücke die Leertaste, um Map Man freizuschütteln.",
-  "Press Esc or P during play to pause, or click the screen.": "Drücke Esc oder P im Spiel für eine Pause, oder klicke auf den Bildschirm."
+  "Press Esc or P during play to pause, or click the screen.": "Drücke Esc oder P im Spiel für eine Pause, oder klicke auf den Bildschirm.",
+  "Use the left stick or the d-pad to move around the map and head for the exit tile.\nPush the stick a little to walk, all the way to run.": "Bewege dich mit dem linken Stick oder dem Steuerkreuz und steuere das Ausgangsfeld an.\nStick leicht drücken zum Gehen, ganz drücken zum Rennen.",
+  "Stepping on this tile will cause Map Man to get stuck.\nPress A to shake him free and get moving again.": "Wer auf dieses Feld tritt, bleibt kleben.\nDrücke A, um Map Man freizuschütteln.",
+  "Press the Menu button during play to pause.\nPress B to step back out of a menu.": "Drücke im Spiel die Menütaste für eine Pause.\nMit B geht es aus jedem Menü zurück."
 }

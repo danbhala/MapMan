@@ -353,5 +353,8 @@
   "CLEAR IT TO SEE ITS HIDDEN TILES": "ПРОЙДИТЕ ЕГО, ЧТОБЫ УВИДЕТЬ СКРЫТЫЕ ПЛИТКИ",
   "Use the arrow keys or WASD to move around the map and head for the exit tile.": "Двигайтесь стрелками или WASD и идите к клетке выхода.",
   "Stepping on this tile will cause Map Man to get stuck.\nPress Space to shake him free and get moving again.": "На этой клетке Map Man прилипает.\nНажмите Пробел, чтобы встряхнуть его и идти дальше.",
-  "Press Esc or P during play to pause, or click the screen.": "Нажмите Esc или P во время игры, чтобы поставить паузу, или щёлкните по экрану."
+  "Press Esc or P during play to pause, or click the screen.": "Нажмите Esc или P во время игры, чтобы поставить паузу, или щёлкните по экрану.",
+  "Use the left stick or the d-pad to move around the map and head for the exit tile.\nPush the stick a little to walk, all the way to run.": "Двигайтесь левым стиком или крестовиной и идите к клетке выхода.\nСтик чуть-чуть — шаг, до упора — бег.",
+  "Stepping on this tile will cause Map Man to get stuck.\nPress A to shake him free and get moving again.": "На этой клетке Map Man прилипает.\nНажмите A, чтобы встряхнуть его и идти дальше.",
+  "Press the Menu button during play to pause.\nPress B to step back out of a menu.": "Нажмите кнопку меню во время игры, чтобы поставить паузу.\nКнопка B возвращает из меню."
 }

@@ -115,3 +115,25 @@ func test_back_ignored_while_dying_and_on_tap_screens() -> void:
 	assert_eq(game.menus.current, "lose_life")
 	game.go_back()
 	assert_eq(game.menus.current, "lose_life")
+
+
+func _pad_b() -> InputEventJoypadButton:
+	var ev := InputEventJoypadButton.new()
+	ev.button_index = JOY_BUTTON_B
+	ev.pressed = true
+	return ev
+
+
+func test_controller_b_steps_back_like_the_back_button() -> void:
+	_play()
+	game.show_pause_menu()
+	game._unhandled_input(_pad_b())
+	assert_eq(game.menus.current, "", "B on the pause sheet resumes")
+	assert_true(game.game_active)
+
+
+func test_controller_b_never_leaves_the_main_menu() -> void:
+	game._on_menu_action("main menu")
+	assert_eq(game.menus.current, "main")
+	game._unhandled_input(_pad_b())
+	assert_eq(game.menus.current, "main", "B on the main menu does nothing")

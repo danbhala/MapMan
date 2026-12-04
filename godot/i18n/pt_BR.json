@@ -345,5 +345,8 @@
   "CLEAR IT TO SEE ITS HIDDEN TILES": "VENÇA PARA VER AS CASAS OCULTAS",
   "Use the arrow keys or WASD to move around the map and head for the exit tile.": "Use as setas ou WASD para se mover pelo mapa e vá até o bloco de saída.",
   "Stepping on this tile will cause Map Man to get stuck.\nPress Space to shake him free and get moving again.": "Pisar neste bloco deixa o Map Man grudado.\nAperte Espaço para sacudi-lo e voltar a andar.",
-  "Press Esc or P during play to pause, or click the screen.": "Aperte Esc ou P durante o jogo para pausar, ou clique na tela."
+  "Press Esc or P during play to pause, or click the screen.": "Aperte Esc ou P durante o jogo para pausar, ou clique na tela.",
+  "Use the left stick or the d-pad to move around the map and head for the exit tile.\nPush the stick a little to walk, all the way to run.": "Use o analógico esquerdo ou o direcional para se mover pelo mapa e vá até o bloco de saída.\nEmpurre um pouco para andar, até o fim para correr.",
+  "Stepping on this tile will cause Map Man to get stuck.\nPress A to shake him free and get moving again.": "Pisar neste bloco deixa o Map Man grudado.\nAperte A para sacudi-lo e voltar a andar.",
+  "Press the Menu button during play to pause.\nPress B to step back out of a menu.": "Aperte o botão Menu durante o jogo para pausar.\nAperte B para voltar de um menu."
 }

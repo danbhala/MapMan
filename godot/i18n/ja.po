@@ -1229,6 +1229,30 @@ msgstr ""
 msgid "Press Esc or P during play to pause, or click the screen."
 msgstr "プレイ中にEscかPで一時停止します。画面をタップしても一時停止します。"
 
+#. Tutorial lesson 1 when playing with a game controller (Xbox-style: left stick, d-pad). Two lines, up to about 85 characters a line
+msgid ""
+"Use the left stick or the d-pad to move around the map and head for the exit tile.\n"
+"Push the stick a little to walk, all the way to run."
+msgstr ""
+"スティックか方向キーでマップを動き、出口のタイルへ向かいましょう。\n"
+"スティックを少し動かすと歩き、大きく動かすと走ります。"
+
+#. Tutorial lesson on the sticky tile with a game controller, where the A button shakes (two lines, up to about 85 characters a line)
+msgid ""
+"Stepping on this tile will cause Map Man to get stuck.\n"
+"Press A to shake him free and get moving again."
+msgstr ""
+"このタイルを踏むとMap Manが動けなくなります。\n"
+"Aボタンで振って解放し、また動き出しましょう。"
+
+#. Tutorial lesson on pausing with a game controller: the Menu (Start) button pauses, B goes back (two lines, up to about 85 characters a line)
+msgid ""
+"Press the Menu button during play to pause.\n"
+"Press B to step back out of a menu."
+msgstr ""
+"プレイ中にメニューボタンで一時停止します。\n"
+"Bボタンでメニューから戻ります。"
+
 #. Tutorial lesson 11 when steering with the touch stick
 msgid "Tap the screen during play to pause. Only a quick tap pauses: a touch that drags moves MapMan."
 msgstr "プレイ中に画面をタップすると一時停止します。一時停止は短いタップだけ：ドラッグするとMapManが動きます。"
