@@ -162,6 +162,10 @@ msgstr "EFEK SUARA"
 msgid "VIBRATION"
 msgstr "GETARAN"
 
+#. Options row (a toggle) in the web version on a computer or console, in place of VIBRATION: makes the browser show the game full screen
+msgid "FULL SCREEN"
+msgstr "LAYAR PENUH"
+
 #. Options row: turns decorative animation off
 msgid "REDUCE MOTION"
 msgstr "KURANGI GERAKAN"

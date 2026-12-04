@@ -162,6 +162,10 @@ msgstr "音效"
 msgid "VIBRATION"
 msgstr "振动"
 
+#. Options row (a toggle) in the web version on a computer or console, in place of VIBRATION: makes the browser show the game full screen
+msgid "FULL SCREEN"
+msgstr "全屏幕"
+
 #. Options row: turns decorative animation off
 msgid "REDUCE MOTION"
 msgstr "减弱动态效果"

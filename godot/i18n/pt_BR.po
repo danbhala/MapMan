@@ -163,6 +163,10 @@ msgstr "EFEITOS SONOROS"
 msgid "VIBRATION"
 msgstr "VIBRAÇÃO"
 
+#. Options row (a toggle) in the web version on a computer or console, in place of VIBRATION: makes the browser show the game full screen
+msgid "FULL SCREEN"
+msgstr "TELA CHEIA"
+
 #. Options row: turns decorative animation off
 msgid "REDUCE MOTION"
 msgstr "REDUZIR MOVIMENTO"

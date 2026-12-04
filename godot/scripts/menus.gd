@@ -950,6 +950,11 @@ func show_options() -> void:
 	var refocus := _refocus_row if not _animate else -1
 	_refocus_row = -1
 	var names := _tl("options")
+	if OptionsActions.offers_full_screen():
+		# A browser on a computer or console can't vibrate, but can fill the screen.
+		states[2] = OptionsActions.full_screen()
+		acts[2] = "full screen"
+		names[2] = tr("FULL SCREEN")
 	for i in acts.size():
 		var on: bool = states[i]
 		var b := _value_row(names[i], TEXT.on if on else TEXT.off, OPTIONS_TOP + i * OPTIONS_PITCH)

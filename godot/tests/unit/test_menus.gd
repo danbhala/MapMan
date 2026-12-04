@@ -447,3 +447,9 @@ func test_release_slips() -> void:
 	m.show_congratulations(2042, true, "mapwoman")
 	assert_has(_texts(), "MAPWOMAN JOINS THE WARDROBE")
 	assert_eq(_press_all(), ["main menu"], "the slip has nothing to press")
+
+
+func test_full_screen_only_in_a_computer_browser() -> void:
+	assert_false(OptionsActions.offers_full_screen(), "the app keeps VIBRATION")
+	assert_true(OptionsActions._switch("full screen on"), "the row's action is a switch")
+	assert_true(OptionsActions._switch("full screen off"))

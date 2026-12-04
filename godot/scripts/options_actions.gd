@@ -39,9 +39,29 @@ static func _switch(act: String) -> bool:
 		"ghost":
 			Save.ghost_on = on
 			Save.save_all()
+		"full screen":
+			set_full_screen(on)
 		"reduce motion":
 			Save.reduce_motion = on
 			Save.save_all()
 		_:
 			return false
 	return true
+
+
+## The web version on a computer or console (not a phone's browser, which
+## keeps VIBRATION) offers FULL SCREEN in Options, and F switches it.
+static func offers_full_screen() -> bool:
+	return OS.has_feature("web") and not Motion.on_phone()
+
+
+## The browser shows the game full screen.
+static func full_screen() -> bool:
+	return DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN
+
+
+## Asks the browser to show the game full screen, or not. Browsers only allow
+## it straight after a click or key press, which an Options row or F always is.
+static func set_full_screen(on: bool) -> void:
+	var mode := DisplayServer.WINDOW_MODE_FULLSCREEN if on else DisplayServer.WINDOW_MODE_WINDOWED
+	DisplayServer.window_set_mode(mode)
