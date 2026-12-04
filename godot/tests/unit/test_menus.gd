@@ -453,3 +453,8 @@ func test_full_screen_only_in_a_computer_browser() -> void:
 	assert_false(OptionsActions.offers_full_screen(), "the app keeps VIBRATION")
 	assert_true(OptionsActions._switch("full screen on"), "the row's action is a switch")
 	assert_true(OptionsActions._switch("full screen off"))
+
+
+func test_steering_is_a_choice_outside_a_computer_browser() -> void:
+	assert_true(ControlsSheet.choosable(), "phones and the app choose tilt or touch")
+	assert_eq(tr("DEVICE LANGUAGE"), "DEVICE LANGUAGE", "the language row names no phone")

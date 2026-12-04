@@ -194,8 +194,8 @@
       "max": 18
     },
     {
-      "id": "PHONE'S LANGUAGE",
-      "note": "Options value and a box on the language sheet: follow the phone's language; the value column holds 17 characters",
+      "id": "DEVICE LANGUAGE",
+      "note": "Options value and a box on the language sheet: follow the language the phone, computer or console is set to; the value column holds 17 characters",
       "max": 17
     },
     {
@@ -1469,6 +1469,16 @@
     {
       "id": "TOUCH",
       "note": "Options value: MapMan is steered with the on-screen touch stick",
+      "max": 14
+    },
+    {
+      "id": "KEYBOARD",
+      "note": "Options CONTROLS value in the web version on a computer, where the keyboard steers and there is nothing to choose",
+      "max": 14
+    },
+    {
+      "id": "CONTROLLER",
+      "note": "Options CONTROLS value in the web version on a computer or console when a game controller is connected",
       "max": 14
     },
     {

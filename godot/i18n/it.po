@@ -109,8 +109,8 @@ msgstr "ISPEZIONE FINALE"
 msgid "LANGUAGE"
 msgstr "LINGUA"
 
-#. Options value and a box on the language sheet: follow the phone's language; the value column holds 17 characters
-msgid "PHONE'S LANGUAGE"
+#. Options value and a box on the language sheet: follow the language the phone, computer or console is set to; the value column holds 17 characters
+msgid "DEVICE LANGUAGE"
 msgstr "LINGUA DI SISTEMA"
 
 #. Main menu row
@@ -1194,6 +1194,14 @@ msgstr "INCLINAZIONE"
 #. Options value: MapMan is steered with the on-screen touch stick
 msgid "TOUCH"
 msgstr "TOCCO"
+
+#. Options CONTROLS value in the web version on a computer, where the keyboard steers and there is nothing to choose
+msgid "KEYBOARD"
+msgstr "TASTIERA"
+
+#. Options CONTROLS value in the web version on a computer or console when a game controller is connected
+msgid "CONTROLLER"
+msgstr "CONTROLLER"
 
 #. Controls row: steer with an on-screen stick that appears where a finger touches and drags
 msgid "DRAG TO MOVE"

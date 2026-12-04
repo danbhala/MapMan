@@ -49,10 +49,15 @@ static func _switch(act: String) -> bool:
 	return true
 
 
-## The web version on a computer or console (not a phone's browser, which
-## keeps VIBRATION) offers FULL SCREEN in Options, and F switches it.
-static func offers_full_screen() -> bool:
+## The web version on a computer or console, not in a phone's browser.
+static func on_computer() -> bool:
 	return OS.has_feature("web") and not Motion.on_phone()
+
+
+## A computer or console's browser (not a phone's, which keeps VIBRATION)
+## offers FULL SCREEN in Options, and F switches it.
+static func offers_full_screen() -> bool:
+	return on_computer()
 
 
 ## The browser shows the game full screen.
