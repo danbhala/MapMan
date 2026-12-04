@@ -11,6 +11,9 @@ const TEXT := {
 	"number": "001-H",
 	"title": "CONTROLS",
 	"modes": ["TILT", "TOUCH"],
+	# A computer or console steers with what it has: nothing to choose.
+	"keyboard": "KEYBOARD",
+	"controller": "CONTROLLER",
 	"items": ["TILT TO MOVE", "DRAG TO MOVE"],
 	"sensitivity": "TILT SENSITIVITY",
 	"levels": ["LOW", "NORMAL", "HIGH"],
@@ -22,7 +25,16 @@ const MODES: Array[String] = ["tilt", "touch"]
 
 ## The way MapMan is steered now, for the options' CONTROLS row.
 static func mode_name() -> String:
+	if not choosable():
+		var pad := not Input.get_connected_joypads().is_empty()
+		return TranslationServer.translate(TEXT.controller if pad else TEXT.keyboard)
 	return TranslationServer.translate(TEXT.modes[1 if Save.controls == "touch" else 0])
+
+
+## Whether there is a way of steering to choose: not in a browser on a
+## computer or console, which steers with its keyboard or controller.
+static func choosable() -> bool:
+	return not OptionsActions.on_computer()
 
 
 ## Saves the choice a row reported: "controls tilt|touch", "sensitivity <n>"
