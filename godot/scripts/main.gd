@@ -1200,6 +1200,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	# A controller's B (and Esc) steps back like Android's back button, but
 	# never closes the game from the main menu.
+	if event.is_action_pressed("full_screen") and OptionsActions.offers_full_screen():
+		OptionsActions.set_full_screen(not OptionsActions.full_screen())
+		if menus.visible and menus.current == "options":
+			menus.show_options()
+		get_viewport().set_input_as_handled()
+		return
 	var back := event.is_action_pressed("back") or event.is_action_pressed("ui_cancel")
 	if back and not (menus.visible and menus.current == "main"):
 		go_back()

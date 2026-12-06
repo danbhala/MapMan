@@ -109,8 +109,8 @@ msgstr "最终检验"
 msgid "LANGUAGE"
 msgstr "语言"
 
-#. Options value and a box on the language sheet: follow the phone's language; the value column holds 17 characters
-msgid "PHONE'S LANGUAGE"
+#. Options value and a box on the language sheet: follow the language the phone, computer or console is set to; the value column holds 17 characters
+msgid "DEVICE LANGUAGE"
 msgstr "跟随系统语言"
 
 #. Main menu row
@@ -161,6 +161,10 @@ msgstr "音效"
 #. Options row (a toggle)
 msgid "VIBRATION"
 msgstr "振动"
+
+#. Options row (a toggle) in the web version on a computer or console, in place of VIBRATION: makes the browser show the game full screen
+msgid "FULL SCREEN"
+msgstr "全屏幕"
 
 #. Options row: turns decorative animation off
 msgid "REDUCE MOTION"
@@ -1180,6 +1184,14 @@ msgstr "倾斜"
 #. Options value: MapMan is steered with the on-screen touch stick
 msgid "TOUCH"
 msgstr "触控"
+
+#. Options CONTROLS value in the web version on a computer, where the keyboard steers and there is nothing to choose
+msgid "KEYBOARD"
+msgstr "WASD"
+
+#. Options CONTROLS value in the web version on a computer or console when a game controller is connected
+msgid "CONTROLLER"
+msgstr "控制器"
 
 #. Controls row: steer with an on-screen stick that appears where a finger touches and drags
 msgid "DRAG TO MOVE"

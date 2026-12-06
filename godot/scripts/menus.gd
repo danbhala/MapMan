@@ -96,7 +96,7 @@ const TEXT := {
 	# 001-C — language
 	"language_number": "001-C",
 	"language_title": "LANGUAGE",
-	"phone_language": "PHONE'S LANGUAGE",
+	"phone_language": "DEVICE LANGUAGE",
 	# nnn-A — paused, and the question before quitting
 	"paused_title": "PAUSED",
 	"suspended": "WORK SUSPENDED AT LEVEL %d",
@@ -950,6 +950,11 @@ func show_options() -> void:
 	var refocus := _refocus_row if not _animate else -1
 	_refocus_row = -1
 	var names := _tl("options")
+	if OptionsActions.offers_full_screen():
+		# A browser on a computer or console can't vibrate, but can fill the screen.
+		states[2] = OptionsActions.full_screen()
+		acts[2] = "full screen"
+		names[2] = tr("FULL SCREEN")
 	for i in acts.size():
 		var on: bool = states[i]
 		var b := _value_row(names[i], TEXT.on if on else TEXT.off, OPTIONS_TOP + i * OPTIONS_PITCH)
@@ -960,7 +965,9 @@ func show_options() -> void:
 		if i == refocus:
 			_first_button = b
 	var y := OPTIONS_TOP + acts.size() * OPTIONS_PITCH
-	var steer := _value_row(tr(ControlsSheet.TEXT.title), ControlsSheet.mode_name(), y)
+	var steer := _value_row(
+		tr(ControlsSheet.TEXT.title), ControlsSheet.mode_name(), y, ControlsSheet.choosable()
+	)
 	_connect(steer, "controls")
 	var lang := _value_row(_t("language_title"), _language_name(Save.locale), y + OPTIONS_PITCH)
 	_connect(lang, "language")
