@@ -112,3 +112,14 @@ func test_ending_can_be_paused_and_quit() -> void:
 	assert_false(game.completed)
 	assert_false(game._woman.visible)
 	assert_false(game._vortex.visible)
+
+
+func test_the_ending_frames_load_only_while_it_plays() -> void:
+	var v := LoopingSprite.new("vortex", 90)
+	add_child_autofree(v)
+	assert_false(v.loaded(), "nothing held before the ending")
+	v.restart()
+	assert_true(v.loaded())
+	v.release()
+	assert_false(v.loaded(), "let go after the ending")
+	assert_null(v.texture)

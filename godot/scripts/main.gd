@@ -727,8 +727,8 @@ func _start_ending() -> void:
 
 func _hide_ending() -> void:
 	_woman.vanish()
-	_vortex.visible = false
-	_hearts.visible = false
+	_vortex.release()
+	_hearts.release()
 
 
 func _update_ending(delta: float) -> void:
